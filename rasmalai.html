@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Rasmalai ❤️</title>
+
+    <link rel="stylesheet" href="rasmalai.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">🍮 Rasmalai</div>
+
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#memories">Memories</a>
+            <a href="#love">Love</a>
+            <a href="#music">Music</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+
+        <div class="hero-text">
+            <h1>For Annu ❤️</h1>
+
+            <h2>My Sweet Rasmalai 🍮</h2>
+
+            <p class="typing">
+                "Some people make life beautiful just by existing."
+            </p>
+
+            <div class="hero-buttons">
+                <button onclick="showMessage('love')">
+                    How Much I Love You ❤️
+                </button>
+
+                <button onclick="showMessage('special')">
+                    Why Are You Special ✨
+                </button>
+
+                <button onclick="showMessage('nickname')">
+                    Why Rasmalai? 🍮
+                </button>
+
+                <button onclick="showMessage('future')">
+                    Our Future 🌙
+                </button>
+
+                <button onclick="showMessage('secret')">
+                    Secret Message 💌
+                </button>
+
+                <button onclick="showRandomLove()">
+                    Surprise Me 🎁
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-image-container">
+            <img src="HERO-IMAGE.jpeg" alt="For Annu - My Sweet Rasmalai" class="hero-image">
+        </div>
+
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" id="love">
+
+        <div class="stat-card">
+            <h3>∞</h3>
+            <p>Love Level</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>100%</h3>
+            <p>Smile Power</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>9999+</h3>
+            <p>Reasons To Smile</p>
+        </div>
+
+    </section>
+
+    <!-- Memories -->
+    <section id="memories">
+
+        <h2 class="section-title">
+            Beautiful Memories ✨
+        </h2>
+
+        <div class="gallery">
+
+            <div class="memory-card">
+                <img src="MEMORY1.jpeg" alt="Cherry Blossom Days">
+
+                <div class="overlay">
+                    Cherry Blossom Days 🌸
+                </div>
+            </div>
+
+            <div class="memory-card">
+                <img src="MEMORY2.jpeg" alt="Under The Moonlight">
+
+                <div class="overlay">
+                    Under The Moonlight 🌙
+                </div>
+            </div>
+
+            <div class="memory-card">
+                <img src="MEMORY3.jpeg" alt="Fireworks And Smiles">
+
+                <div class="overlay">
+                    Fireworks And Smiles 🎆
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Music Player -->
+    <section id="music">
+
+        <h2 class="section-title">
+            Our Playlist 🎵
+        </h2>
+
+        <div class="music-player">
+
+            <h3 id="songName">song1.mp3</h3>
+
+            <div class="controls">
+
+                <button onclick="previousSong()">⏮</button>
+
+                <button onclick="toggleMusic()" id="playBtn">
+                    ▶
+                </button>
+
+                <button onclick="nextSong()">⏭</button>
+
+            </div>
+
+            <audio id="audioPlayer">
+                <source src="song1.mp3" type="audio/mpeg">
+            </audio>
+
+        </div>
+
+    </section>
+
+    <!-- Credit -->
+    <footer class="credit">
+
+        Crafted with love, dreams and countless heartbeats by
+
+        <span class="creator">
+            Madhur (Kutta)
+        </span>,
+
+        for the girl who made his world sweeter —
+
+        his
+
+        <span class="lover">
+            Rasmalai 🍮❤️
+        </span>
+
+    </footer>
+
+    <!-- Love Popup -->
+    <div class="love-popup" id="lovePopup">
+
+        <div class="popup-card">
+
+            <span class="close" onclick="closePopup()">
+                ✕
+            </span>
+
+            <div class="popup-heart">
+                ❤️
+            </div>
+
+            <h2>
+                Message For Rasmalai 🍮
+            </h2>
+
+            <p id="popupText"></p>
+
+        </div>
+
+    </div>
+
+    <script src="rasmalai.js"></script>
+
+</body>
+</html>
