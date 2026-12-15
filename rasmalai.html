@@ -3,206 +3,512 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For My Rasmalai ❤️</title>
-
-    <link rel="stylesheet" href="rasmalai.css">
+    <title>For Annu — Rasmalai</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="rasmalai.css">
 </head>
 <body>
 
-    <div id="particles"></div>
+    <!-- Top Navigation -->
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a href="#hero" class="brand">
+                <span class="seal-mark" aria-hidden="true">K·R</span>
+                <span>Rasmalai</span>
+            </a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">🍮 Rasmalai</div>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#letters">Letters</a>
+                <a href="#open-when">Open when</a>
+                <a href="#memories">Memories</a>
+                <a href="#music">Soundtrack</a>
+                <a href="#note-jar">Note jar</a>
+            </nav>
 
-        <div class="nav-links">
-            <a href="#hero">Home</a>
-            <a href="#memories">Memories</a>
-            <a href="#love">Love</a>
-            <a href="#music">Music</a>
+            <div class="topbar-actions">
+                <button type="button" class="nav-audio-btn" id="navAudioBtn">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span id="navAudioLabel">Play our song</span>
+                </button>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
         </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="#letters">Letters</a>
+        <a href="#open-when">Open when</a>
+        <a href="#memories">Memories</a>
+        <a href="#music">Soundtrack</a>
+        <a href="#note-jar">Note jar</a>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-
-        <div class="hero-text">
-            <h1>For Annu ❤️</h1>
-
-            <h2>My Sweet Rasmalai 🍮</h2>
-
-            <p class="typing">
-                "Some people make life beautiful just by existing."
-            </p>
-
-            <div class="hero-buttons">
-                <button onclick="showMessage('love')">
-                    How Much I Love You ❤️
-                </button>
-
-                <button onclick="showMessage('special')">
-                    Why Are You Special ✨
-                </button>
-
-                <button onclick="showMessage('nickname')">
-                    Why Rasmalai? 🍮
-                </button>
-
-                <button onclick="showMessage('future')">
-                    Our Future 🌙
-                </button>
-
-                <button onclick="showMessage('secret')">
-                    Secret Message 💌
-                </button>
-
-                <button onclick="showRandomLove()">
-                    Surprise Me 🎁
-                </button>
+    <main>
+        <!-- Hero Scene -->
+        <section class="hero" id="hero">
+            <div class="hero-scene" aria-hidden="true">
+                <img src="HERO-IMAGE.jpeg" alt="">
             </div>
-        </div>
 
-        <div class="hero-image-container">
-            <img src="HERO-IMAGE.jpeg" alt="For Annu - My Sweet Rasmalai" class="hero-image">
-        </div>
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <div class="hero-meta">
+                        <span class="hero-meta-dot" aria-hidden="true"></span>
+                        <span>For Annu · From Madhur (Kutta)</span>
+                    </div>
 
-    </section>
+                    <h1>For Annu, my Rasmalai</h1>
 
-    <!-- Stats -->
-    <section class="stats" id="love">
+                    <p class="hero-subhead">
+                        A quiet keepsake of letters, late-night memories, and our songs — made by Madhur (Kutta) for the girl who makes every ordinary evening sweeter.
+                    </p>
 
-        <div class="stat-card">
-            <h3>∞</h3>
-            <p>Love Level</p>
-        </div>
-
-        <div class="stat-card">
-            <h3>100%</h3>
-            <p>Smile Power</p>
-        </div>
-
-        <div class="stat-card">
-            <h3>9999+</h3>
-            <p>Reasons To Smile</p>
-        </div>
-
-    </section>
-
-    <!-- Memories -->
-    <section id="memories">
-
-        <h2 class="section-title">
-            Beautiful Memories ✨
-        </h2>
-
-        <div class="gallery">
-
-            <div class="memory-card">
-                <img src="MEMORY1.jpeg" alt="Cherry Blossom Days">
-
-                <div class="overlay">
-                    Cherry Blossom Days 🌸
+                    <div class="hero-actions">
+                        <a href="#letters" class="btn btn-primary">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                            Read the letter
+                        </a>
+                        <button type="button" class="btn btn-secondary" id="heroPlayBtn">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                            Play our song
+                        </button>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="memory-card">
-                <img src="MEMORY2.jpeg" alt="Under The Moonlight">
+        <!-- Section 1: Letters & Keepsake Desk -->
+        <section class="section" id="letters">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-label">01 · Stationery desk</p>
+                        <h2 class="section-title">Five letters for you</h2>
+                    </div>
+                    <p class="section-desc">
+                        Choose a tab to read each note on warm paper, or fold and seal it back whenever you like.
+                    </p>
+                </div>
 
-                <div class="overlay">
-                    Under The Moonlight 🌙
+                <div class="desk-grid">
+                    <div class="letter-shell">
+                        <div class="letter-tabs" role="tablist" aria-label="Letter categories">
+                            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-letter="love">How much</button>
+                            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-letter="special">Why you</button>
+                            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-letter="nickname">Why Rasmalai</button>
+                            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-letter="future">Our future</button>
+                            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-letter="secret">Secret note</button>
+                        </div>
+
+                        <article class="paper-sheet" aria-live="polite">
+                            <div class="paper-top">
+                                <span class="paper-postmark" id="letterPostmark">Letter 01 · From Madhur (Kutta) to Annu (Rasmalai)</span>
+                                <button type="button" class="seal-toggle" id="sealToggleBtn" aria-pressed="true">
+                                    <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9Z"/><path d="M9 12h6"/></svg>
+                                    <span id="sealToggleLabel">Fold letter</span>
+                                </button>
+                            </div>
+
+                            <h3 class="paper-title" id="letterTitle">If love had a measure</h3>
+                            <div class="paper-body is-open" id="letterBody"></div>
+
+                            <div class="paper-footer">
+                                <span>Kept for Annu</span>
+                                <span class="paper-signoff" id="letterSignoff">Madhur (Kutta)</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <aside class="desk-side">
+                        <div class="side-card">
+                            <div class="side-card-head">
+                                <h3 class="side-card-title">Keepsake ledger</h3>
+                                <span class="seal-mark" aria-hidden="true">K·R</span>
+                            </div>
+                            <div class="ledger-list">
+                                <div class="ledger-row">
+                                    <span class="ledger-key">Written for</span>
+                                    <span class="ledger-val is-accent">Annu (Rasmalai)</span>
+                                </div>
+                                <div class="ledger-row">
+                                    <span class="ledger-key">Written by</span>
+                                    <span class="ledger-val">Madhur (Kutta)</span>
+                                </div>
+                                <div class="ledger-row">
+                                    <span class="ledger-key">Open when</span>
+                                    <span class="ledger-val tabular" id="ledgerEnvelopes">0 / 4 opened</span>
+                                </div>
+                                <div class="ledger-row">
+                                    <span class="ledger-key">Note jar</span>
+                                    <span class="ledger-val tabular" id="ledgerNotes">3 pinned</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="side-card">
+                            <div class="side-card-head">
+                                <h3 class="side-card-title">A pocket reminder</h3>
+                            </div>
+                            <p class="pocket-note-text" id="pocketNoteText">
+                                Sending a quiet hug across the screen to my favorite Rasmalai.
+                            </p>
+                            <div class="pocket-note-foot">
+                                <span class="pocket-index tabular" id="pocketIndex">01 / 06</span>
+                                <button type="button" class="btn-ghost" id="shufflePocketBtn">
+                                    <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>
+                                    Another note
+                                </button>
+                            </div>
+                        </div>
+                    </aside>
                 </div>
             </div>
+        </section>
 
-            <div class="memory-card">
-                <img src="MEMORY3.jpeg" alt="Fireworks And Smiles">
+        <!-- Section 2: Open When Envelopes -->
+        <section class="section" id="open-when">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-label">02 · Sealed for later</p>
+                        <h2 class="section-title">Open when you need one</h2>
+                    </div>
+                    <button type="button" class="btn-ghost" id="resetEnvelopesBtn">
+                        <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                        Seal all again
+                    </button>
+                </div>
 
-                <div class="overlay">
-                    Fireworks And Smiles 🎆
+                <div class="envelopes-grid">
+                    <button type="button" class="envelope-card" data-envelope="miss">
+                        <div class="envelope-top">
+                            <span class="envelope-icon" aria-hidden="true">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                            </span>
+                            <span class="envelope-state">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span class="envelope-state-label">Sealed</span>
+                            </span>
+                        </div>
+                        <h3 class="envelope-title">Open when you miss me</h3>
+                        <p class="envelope-hint">For the quiet moments between our calls.</p>
+                    </button>
+
+                    <button type="button" class="envelope-card" data-envelope="heavy">
+                        <div class="envelope-top">
+                            <span class="envelope-icon" aria-hidden="true">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                            </span>
+                            <span class="envelope-state">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span class="envelope-state-label">Sealed</span>
+                            </span>
+                        </div>
+                        <h3 class="envelope-title">Open when the day felt heavy</h3>
+                        <p class="envelope-hint">When everything felt loud and you just want calm.</p>
+                    </button>
+
+                    <button type="button" class="envelope-card" data-envelope="midnight">
+                        <div class="envelope-top">
+                            <span class="envelope-icon" aria-hidden="true">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                            </span>
+                            <span class="envelope-state">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span class="envelope-state-label">Sealed</span>
+                            </span>
+                        </div>
+                        <h3 class="envelope-title">Open when it is past midnight</h3>
+                        <p class="envelope-hint">When sleep takes its time arriving.</p>
+                    </button>
+
+                    <button type="button" class="envelope-card" data-envelope="smile">
+                        <div class="envelope-top">
+                            <span class="envelope-icon" aria-hidden="true">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+                            </span>
+                            <span class="envelope-state">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span class="envelope-state-label">Sealed</span>
+                            </span>
+                        </div>
+                        <h3 class="envelope-title">Open when you need a smile</h3>
+                        <p class="envelope-hint">Three quick truths from Kutta.</p>
+                    </button>
                 </div>
             </div>
+        </section>
 
-        </div>
+        <!-- Section 3: Memories Album -->
+        <section class="section" id="memories">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-label">03 · Photo album</p>
+                        <h2 class="section-title">Frames worth keeping</h2>
+                    </div>
+                    <p class="section-desc">
+                        Select any frame to read the story behind it and step through the album.
+                    </p>
+                </div>
 
-    </section>
+                <div class="memories-grid">
+                    <button type="button" class="memory-card is-featured" data-memory-index="0">
+                        <div class="memory-frame">
+                            <img src="MEMORY1.jpeg" alt="Couple standing beneath pink cherry blossoms">
+                        </div>
+                        <div class="memory-meta">
+                            <div>
+                                <p class="memory-date">Chapter 01</p>
+                                <h3 class="memory-title">Cherry blossom afternoon</h3>
+                            </div>
+                            <span class="memory-open-hint">
+                                Open
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                            </span>
+                        </div>
+                    </button>
 
-    <!-- Music Player -->
-    <section id="music">
+                    <div class="memories-stack">
+                        <button type="button" class="memory-card" data-memory-index="1">
+                            <div class="memory-frame">
+                                <img src="MEMORY2.jpeg" alt="Couple sitting on a hillside looking over city lights under a crescent moon">
+                            </div>
+                            <div class="memory-meta">
+                                <div>
+                                    <p class="memory-date">Chapter 02</p>
+                                    <h3 class="memory-title">Under the moonlight</h3>
+                                </div>
+                                <span class="memory-open-hint">
+                                    Open
+                                    <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                </span>
+                            </div>
+                        </button>
 
-        <h2 class="section-title">
-            Our Playlist 🎵
-        </h2>
+                        <button type="button" class="memory-card" data-memory-index="2">
+                            <div class="memory-frame">
+                                <img src="MEMORY3.jpeg" alt="Couple holding sparklers on a beach with fireworks over the water">
+                            </div>
+                            <div class="memory-meta">
+                                <div>
+                                    <p class="memory-date">Chapter 03</p>
+                                    <h3 class="memory-title">Fireworks by the water</h3>
+                                </div>
+                                <span class="memory-open-hint">
+                                    Open
+                                    <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                                </span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <div class="music-player">
+        <!-- Section 4: Soundtrack -->
+        <section class="section" id="music">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-label">04 · Our soundtrack</p>
+                        <h2 class="section-title">Two songs for late nights</h2>
+                    </div>
+                    <p class="section-desc">
+                        Scrub anywhere on the timeline, loop a favorite track, or press Space to pause.
+                    </p>
+                </div>
 
-            <h3 id="songName">song1.mp3</h3>
+                <div class="player-shell">
+                    <div class="player-now">
+                        <div>
+                            <div class="player-label">
+                                <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                                <span id="playerStatusLabel">Ready to play</span>
+                            </div>
+                            <h3 class="player-track-title" id="playerTitle">Our First Song</h3>
+                            <p class="player-track-sub" id="playerArtist">Track 01 · song1.mp3</p>
+                        </div>
 
-            <div class="controls">
+                        <div class="scrubber-wrap">
+                            <label for="scrubber" class="sr-only">Seek track position</label>
+                            <input type="range" id="scrubber" class="scrubber" min="0" max="1000" value="0">
+                            <div class="time-row">
+                                <span id="currentTime" class="tabular">00:00</span>
+                                <span id="totalTime" class="tabular">--:--</span>
+                            </div>
+                        </div>
 
-                <button onclick="previousSong()">⏮</button>
+                        <div class="player-controls">
+                            <button type="button" class="ctrl-btn" id="prevTrackBtn" aria-label="Previous track">
+                                <svg class="icon" viewBox="0 0 24 24"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+                            </button>
 
-                <button onclick="toggleMusic()" id="playBtn">
-                    ▶
-                </button>
+                            <button type="button" class="ctrl-play" id="playPauseBtn" aria-label="Play track">
+                                <svg class="icon icon-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                                <svg class="icon icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                            </button>
 
-                <button onclick="nextSong()">⏭</button>
+                            <button type="button" class="ctrl-btn" id="nextTrackBtn" aria-label="Next track">
+                                <svg class="icon" viewBox="0 0 24 24"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+                            </button>
 
+                            <button type="button" class="ctrl-btn" id="loopBtn" aria-label="Repeat track" aria-pressed="false">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+                            </button>
+
+                            <button type="button" class="ctrl-btn" id="muteBtn" aria-label="Mute audio" aria-pressed="false">
+                                <svg class="icon" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                            </button>
+                        </div>
+
+                        <audio id="audioPlayer" preload="metadata"></audio>
+                    </div>
+
+                    <div class="playlist" role="list" aria-label="Track list">
+                        <button type="button" class="track-row is-active" data-track-index="0" role="listitem">
+                            <span class="track-row-left">
+                                <span class="track-num">01</span>
+                                <span>
+                                    <span class="track-name">Our First Song</span>
+                                    <span class="track-artist">song1.mp3</span>
+                                </span>
+                            </span>
+                            <span class="track-dur">--:--</span>
+                        </button>
+
+                        <button type="button" class="track-row" data-track-index="1" role="listitem">
+                            <span class="track-row-left">
+                                <span class="track-num">02</span>
+                                <span>
+                                    <span class="track-name">I Love You</span>
+                                    <span class="track-artist">Akull · song2.mp3</span>
+                                </span>
+                            </span>
+                            <span class="track-dur">--:--</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Note Jar -->
+        <section class="section" id="note-jar">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <p class="section-label">05 · Note jar</p>
+                        <h2 class="section-title">Leave a note on the board</h2>
+                    </div>
+                    <p class="section-desc">
+                        Add a wish, a memory, or a message back for Kutta — saved right in your browser.
+                    </p>
+                </div>
+
+                <div class="jar-grid">
+                    <form class="jar-form" id="jarForm">
+                        <div class="field-group">
+                            <label for="jarTag" class="field-label">Kind of note</label>
+                            <select id="jarTag" class="select">
+                                <option value="For Kutta">For Kutta</option>
+                                <option value="A wish">A wish</option>
+                                <option value="A memory">A memory</option>
+                                <option value="Just because">Just because</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="jarAuthor" class="field-label">From</label>
+                            <input type="text" id="jarAuthor" class="input" value="Annu (Rasmalai)" maxlength="40" placeholder="Your name">
+                        </div>
+
+                        <div class="field-group">
+                            <label for="jarText" class="field-label">Note</label>
+                            <textarea id="jarText" class="textarea" maxlength="240" placeholder="Write something small to keep here" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+                            Pin note
+                        </button>
+                    </form>
+
+                    <div class="jar-notes" id="jarNotesList" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="seal-mark" aria-hidden="true">K·R</span>
+                <span>Made by <strong>Madhur (Kutta)</strong> for <strong>Annu (Rasmalai)</strong></span>
             </div>
 
-            <audio id="audioPlayer">
-                <source src="song1.mp3" type="audio/mpeg">
-            </audio>
-
+            <div class="footer-shortcuts">
+                <span><span class="keycap">Space</span>Play / pause</span>
+                <span><span class="keycap">Esc</span>Close modal</span>
+            </div>
         </div>
-
-    </section>
-
-    <!-- Credit -->
-    <footer class="credit">
-
-        Crafted with love, dreams and countless heartbeats by
-
-        <span class="creator">
-            Madhur (Kutta)
-        </span>,
-
-        for the girl who made his world sweeter —
-
-        his
-
-        <span class="lover">
-            Rasmalai 🍮❤️
-        </span>
-
     </footer>
 
-    <!-- Love Popup -->
-    <div class="love-popup" id="lovePopup">
+    <!-- Open When Envelope Dialog -->
+    <div class="dialog-backdrop" id="envelopeDialog" role="dialog" aria-modal="true" aria-labelledby="envelopeDialogTitle" aria-hidden="true">
+        <div class="dialog-panel">
+            <div class="paper-top">
+                <span class="paper-postmark" id="envelopePostmark">Envelope</span>
+                <button type="button" class="dialog-close" id="closeEnvelopeBtn" aria-label="Close envelope">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <h3 class="paper-title" id="envelopeDialogTitle">Title</h3>
+            <div class="paper-body is-open" id="envelopeDialogBody"></div>
+            <div class="paper-footer">
+                <span>From the keepsake box</span>
+                <span class="paper-signoff" id="envelopeDialogSignoff">Madhur (Kutta)</span>
+            </div>
+        </div>
+    </div>
 
-        <div class="popup-card">
-
-            <span class="close" onclick="closePopup()">
-                ✕
-            </span>
-
-            <div class="popup-heart">
-                ❤️
+    <!-- Memory Lightbox Dialog -->
+    <div class="dialog-backdrop" id="lightboxDialog" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+        <div class="dialog-panel is-dark">
+            <div class="dialog-head" style="margin-bottom: 12px; padding: 4px 8px 0;">
+                <span class="paper-postmark" style="color: var(--text-muted);" id="lightboxDate">Chapter 01</span>
+                <button type="button" class="dialog-close" id="closeLightboxBtn" aria-label="Close memory">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+                </button>
             </div>
 
-            <h2>
-                Message For Rasmalai 🍮
-            </h2>
+            <div class="lightbox-img-wrap">
+                <img id="lightboxImg" src="MEMORY1.jpeg" alt="">
+            </div>
 
-            <p id="popupText"></p>
-
+            <div class="lightbox-caption">
+                <div>
+                    <h3 class="memory-title" id="lightboxTitle">Cherry blossom afternoon</h3>
+                    <p class="lightbox-story" id="lightboxStory"></p>
+                </div>
+                <div class="lightbox-nav">
+                    <button type="button" class="ctrl-btn" id="prevMemoryBtn" aria-label="Previous memory">
+                        <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <button type="button" class="ctrl-btn" id="nextMemoryBtn" aria-label="Next memory">
+                        <svg class="icon icon-sm" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
         </div>
-
     </div>
 
     <script src="rasmalai.js"></script>
-
 </body>
 </html>
